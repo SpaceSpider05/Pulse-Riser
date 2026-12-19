@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 152" width="900" height="152" role="img" aria-label="Pulse FX - Pulse Riser 2.0 preview">
+ <defs>
+  <linearGradient id="a"><stop stop-color="#77e8d3"/><stop offset="1" stop-color="#b5a1ff"/></linearGradient>
+  <linearGradient id="b" x2="1" y2=".4"><stop stop-color="#11131b"/><stop offset="1" stop-color="#222137"/></linearGradient>
+ </defs>
+ <rect width="900" height="152" rx="18" fill="url(#b)"/>
+ <g fill="none" stroke-linecap="round" stroke-width="7" stroke="#b5a1ff">
+  <path d="M43 73v10 M55 64v28 M67 49v58 M79 59v38 M91 70v16"/>
+ </g>
+ <g font-family="Segoe UI,Arial,sans-serif">
+  <text x="122" y="48" font-size="14" font-weight="bold" letter-spacing="4" fill="#77e8d3">PULSE FX</text>
+  <text x="119" y="108" font-size="56" font-weight="bold" letter-spacing="-2" fill="#fafaff">Pulse Riser</text>
+  <rect x="443" y="75" width="119" height="30" rx="15" fill="#34314d"/>
+  <text x="502" y="95" font-size="12" font-weight="bold" text-anchor="middle" letter-spacing="1" fill="#ddcfff">2.0 PREVIEW</text>
+ </g>
+ <path stroke="url(#a)" stroke-width="5" stroke-linecap="round" fill="none" d="M612 76v1 M622 75v3 M632 73v7 M642 74v5 M652 71v11 M662 69v15 M672 72v9 M682 70v13 M692 64v25 M702 60v33 M712 67v19 M722 71v11 M732 66v21 M742 57v39 M752 48v57 M762 56v41 M772 65v23 M782 61v31 M792 50v53 M802 36v81 M812 23v107 M822 35v83 M832 49v55 M842 61v31 M852 72v9"/>
+</svg>
