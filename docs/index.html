@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Pulse Riser — Vocal transitions for Windows | Pulse FX</title>
+<meta name="description" content="Turn a vocal into a tempo-synced reverse swell. Hear three Pulse Riser demos and download the free Windows VST3 and VST2 preview.">
+<meta property="og:title" content="Pulse Riser — Turn a vocal into a transition">
+<meta property="og:image" content="https://spacespider05.github.io/Pulse-Riser/images/rhythmic.png">
+<meta property="og:description" content="Listen to three effects and try the free Windows plugin.">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+<script src="site.js" defer></script>
+</head>
+<body>
+<header><nav class="wrap"><a class="logo" href="./"><img src="mark.svg" alt="" width="32">Pulse FX</a>
+<a href="#demo">Listen</a><a href="#workflow">Workflow</a><a href="#install">Install</a>
+<a class="git" href="https://github.com/SpaceSpider05/Pulse-Riser">GitHub ↗</a></nav></header>
+<main>
+<section class="hero">
+<svg id="waves" viewBox="0 0 1500 700" preserveAspectRatio="none" aria-hidden="true"></svg>
+<div class="wrap split">
+<div><div class="label"><i></i> Version 2.0 preview</div>
+<h1>Pulse <span>Riser</span></h1>
+<h2>Turn a vocal into a transition.</h2>
+<p>Capture a syllable, shape a reverse swell to the beat, then drag the finished WAV into your Playlist.</p>
+<div class="actions"><a class="button" href="https://github.com/SpaceSpider05/Pulse-Riser/releases/download/v2.0.0-preview/Pulse-Riser-Setup.exe"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Free download</a>
+<a class="secondary" href="#demo">▷ &nbsp;Hear it</a></div>
+<small>Windows x64 &nbsp; · &nbsp; VST3 + VST2 &nbsp; · &nbsp; Unsigned installer</small></div>
+<a class="screen" href="images/rhythmic.png" aria-label="Open full-size plugin screenshot"><img width="790" height="646" src="images/rhythmic.png" alt="Pulse Riser showing Half-Bar Tremolo at 128 BPM"></a>
+</div></section>
+<section id="demo" class="wrap block">
+<div class="label">Sound demo &nbsp; / &nbsp; 128 BPM</div>
+<h2>One vowel, three transitions.</h2>
+<p>Compare the synthesized “ah” with three renders from Pulse Riser.</p>
+<div id="players"></div>
+<noscript><a href="audio/dry.wav">Original</a> · <a href="audio/Classic.wav">Classic</a> · <a href="audio/Rhythmic.wav">Rhythmic</a> · <a href="audio/Direct.wav">Direct</a></noscript>
+<p role="status" id="status"></p></section>
+<section id="workflow" class="wrap block split">
+<a class="screen" href="images/selection.png"><img loading="lazy" width="790" height="646" src="images/selection.png" alt="A vowel selected in the raw waveform"></a>
+<div><div class="label">Workflow</div><h2>From take to timeline.</h2>
+<ol><li><strong>Capture</strong>Play the phrase through your mixer insert and press Stop inside Pulse Riser. You can also import a WAV.</li>
+<li><strong>Shape</strong>Select a vowel, choose one of 15 presets and set a length from a 1/32 note to eight bars.</li>
+<li><strong>Drop</strong>Click Generate riser, listen back and drag the WAV into your arrangement. Align its end with the next beat.</li></ol>
+<a class="link" href="https://github.com/SpaceSpider05/Pulse-Riser/blob/main/Pulse-Riser-Guide.md">Read the full guide ↗</a>
+</div></section>
+<section class="wrap block" id="install">
+<div class="label">Windows x64</div><h2>Set up in FL Studio.</h2>
+<p>Tested in FL Studio 2026. This preview uses an unsigned Windows installer.</p>
+<ol><li><strong>Install the plugin</strong>Close your DAW. <a class="link" href="https://github.com/SpaceSpider05/Pulse-Riser/releases/download/v2.0.0-preview/Pulse-Riser-Setup.exe">Download and run Pulse-Riser-Setup.exe</a> and choose VST3, VST2 or both.</li>
+<li><strong>Scan for plugins</strong>Open Options → Manage plugins. Check your search paths, then click Find installed plugins.
+<details><summary>Installation folders</summary>VST3 <code>%CommonProgramFiles%\VST3</code><br>VST2 <code>%LOCALAPPDATA%\Programs\Pulse FX\Plugins</code></details></li>
+<li><strong>Open Pulse Riser</strong>Select it in a Mixer effect slot. Choose VST3 for the resizable editor and optional stereo sidechain.</li></ol>
+<a class="link" href="https://github.com/SpaceSpider05/Pulse-Riser/releases/tag/v2.0.0-preview">Release notes ↗</a> &nbsp; &nbsp; <a class="link" href="https://github.com/SpaceSpider05/Pulse-Riser/blob/main/SHA256SUMS">Verify checksum ↗</a>
+</section></main>
+<footer class="wrap">Built by <a href="https://github.com/SpaceSpider05">SpaceSpider05</a><a href="https://github.com/SpaceSpider05/Pulse-Riser/issues">Send feedback ↗</a></footer>
+</body></html>

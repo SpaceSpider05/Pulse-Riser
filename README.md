@@ -6,6 +6,8 @@ Turn a syllable into a reverse swell that lands on the next beat. Capture a voca
 
 **Windows x64** · **VST3 & VST2** · **15 factory presets** · **Tested in FL Studio 2026**
 
+**[Visit the website and hear the demos](https://spacespider05.github.io/Pulse-Riser/)**
+
 ## ⬇️ Download for Windows
 
 **[Download Pulse Riser 2.0 Preview (.exe)](https://github.com/SpaceSpider05/Pulse-Riser/releases/download/v2.0.0-preview/Pulse-Riser-Setup.exe)** &nbsp; · &nbsp; [Release notes](https://github.com/SpaceSpider05/Pulse-Riser/releases/tag/v2.0.0-preview) &nbsp; · &nbsp; [SHA-256 checksum](SHA256SUMS)
