@@ -6,7 +6,7 @@ Turn a syllable into a reverse swell that lands on the next beat. Capture a voca
 
 **Windows x64** · **VST3 & VST2** · **15 factory presets** · **Tested in FL Studio 2026**
 
-**[Visit the website and hear the demos](https://spacespider05.github.io/Pulse-Riser/)**
+**[Try Pulse Riser in your browser](https://spacespider05.github.io/Pulse-Riser/#demo)**
 
 ## ⬇️ Download for Windows
 
@@ -64,6 +64,17 @@ Both formats captured a stock vocal from playback and dropped a generated stereo
 | VST3 | Rhythmic · ½ bar | 24-bit PCM | 40,708 | −14.23 dBFS |
 
 The project is a **Windows preview**. Other DAWs, macOS, and AU remain unverified or unsupported. See [engineering notes, benchmarks, and known limits](Engineering-and-QA.md).
+
+## Interactive browser preview
+
+The website runs the same render engine in a WebAssembly worker. Start a loop, switch modes and adjust the controls. Edits re-render the sound locally and crossfade into playback. Imports use the first five seconds of a file up to 10 MB. No audio is uploaded.
+
+To rebuild the preview from the repository root with Zig 0.13.0 and compare it with the desktop reference renders using Node 22 or later, run
+
+```sh
+zig cc -target wasm32-wasi -mexec-model=reactor -O3 Source/web.c -o docs/pulse.wasm
+node Source/web_test.cjs
+```
 
 ## 🛠️ Build from source
 

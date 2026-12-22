@@ -4,17 +4,17 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Pulse Riser — Vocal transitions for Windows | Pulse FX</title>
-<meta name="description" content="Turn a vocal into a tempo-synced reverse swell. Hear three Pulse Riser demos and download the free Windows VST3 and VST2 preview.">
+<meta name="description" content="Turn a vocal into a tempo-synced reverse swell. Try Pulse Riser with your own audio and download the free Windows VST3 and VST2 preview.">
 <meta property="og:title" content="Pulse Riser — Turn a vocal into a transition">
 <meta property="og:image" content="https://spacespider05.github.io/Pulse-Riser/images/rhythmic.png">
 <meta property="og:description" content="Listen to three effects and try the free Windows plugin.">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
-<script src="site.js" defer></script>
+<link rel="stylesheet" href="style.css?v=2">
+<script src="site.js" defer></script><script src="lab.js" defer></script>
 </head>
 <body>
 <header><nav class="wrap"><a class="logo" href="./"><img src="mark.svg" alt="" width="32">Pulse FX</a>
-<a href="#demo">Listen</a><a href="#workflow">Workflow</a><a href="#install">Install</a>
+<a href="#demo">Try live</a><a href="#workflow">Workflow</a><a href="#install">Install</a>
 <a class="git" href="https://github.com/SpaceSpider05/Pulse-Riser">GitHub ↗</a></nav></header>
 <main>
 <section class="hero">
@@ -25,17 +25,40 @@
 <h2>Turn a vocal into a transition.</h2>
 <p>Capture a syllable, shape a reverse swell to the beat, then drag the finished WAV into your Playlist.</p>
 <div class="actions"><a class="button" href="https://github.com/SpaceSpider05/Pulse-Riser/releases/download/v2.0.0-preview/Pulse-Riser-Setup.exe"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 15v5h16v-5"/></svg>Free download</a>
-<a class="secondary" href="#demo">▷ &nbsp;Hear it</a></div>
+<a class="secondary" href="#demo">▷ &nbsp;Try live</a></div>
 <small>Windows x64 &nbsp; · &nbsp; VST3 + VST2 &nbsp; · &nbsp; Unsigned installer</small></div>
 <a class="screen" href="images/rhythmic.png" aria-label="Open full-size plugin screenshot"><img width="790" height="646" src="images/rhythmic.png" alt="Pulse Riser showing Half-Bar Tremolo at 128 BPM"></a>
 </div></section>
 <section id="demo" class="wrap block">
-<div class="label">Sound demo &nbsp; / &nbsp; 128 BPM</div>
-<h2>One vowel, three transitions.</h2>
-<p>Compare the synthesized “ah” with three renders from Pulse Riser.</p>
-<div id="players"></div>
+<div class="label"><i></i> Interactive preview</div>
+<h2>Play with Pulse Riser.</h2>
+<p>Start the loop and adjust the sound. Try the synth vowel or load your own clip. Audio stays on your device.</p>
+<div id="lab" hidden>
+<div class="toolbar">
+<div id="modes" role="group" aria-label="Effect mode">
+<button type="button">Classic</button><button type="button" aria-pressed="true">Rhythmic</button><button type="button">Direct</button>
+</div>
+<div class="files"><button id="sample" hidden>Reset sample</button><button id="import">＋ Load audio</button>
+<input hidden id="file" type="file" accept="audio/*"></div>
+</div>
+<div id="scope">
+<div class="readout"><strong id="clipName">Synth vowel</strong><span id="time"></span></div>
+<div class="trace"><canvas id="wave" width="1800" height="240" aria-label="Audio waveform"></canvas><div id="cursor"></div></div>
+</div>
+<div class="transport"><button id="play" disabled>▶ Play loop</button><button id="dry" aria-pressed="false">Original</button><span id="state" role="status">Loading engine…</span></div>
+<div class="controls">
+<label>Tempo <output for="tempo"></output><input id="tempo" type="range" min="70" max="180" value="128"></label>
+<label>Length <output for="length"></output><input id="length" type="range" min="3" max="6" value="4"></label>
+<label>Pitch <output for="pitch"></output><input id="pitch" type="range" min="-12" max="12" value="0"></label>
+<label>Reverb mix <output for="wet"></output><input id="wet" type="range" value="100"></label>
+<label>Pulse depth <output for="depth"></output><input id="depth" type="range" value="83"></label>
+</div>
+<small>Uses the plugin engine in your browser. Each edit briefly re-renders the loop. Imports use the first 5 seconds, up to 10 MB.</small>
+</div>
+<p id="notice" role="alert"></p>
+<details id="examples"><summary>Listen to the original and three preset renders</summary><div id="players"></div>
 <noscript><a href="audio/dry.wav">Original</a> · <a href="audio/Classic.wav">Classic</a> · <a href="audio/Rhythmic.wav">Rhythmic</a> · <a href="audio/Direct.wav">Direct</a></noscript>
-<p role="status" id="status"></p></section>
+<p role="status" id="status"></p></details></section>
 <section id="workflow" class="wrap block split">
 <a class="screen" href="images/selection.png"><img loading="lazy" width="790" height="646" src="images/selection.png" alt="A vowel selected in the raw waveform"></a>
 <div><div class="label">Workflow</div><h2>From take to timeline.</h2>
@@ -55,3 +78,4 @@
 </section></main>
 <footer class="wrap">Built by <a href="https://github.com/SpaceSpider05">SpaceSpider05</a><a href="https://github.com/SpaceSpider05/Pulse-Riser/issues">Send feedback ↗</a></footer>
 </body></html>
+
